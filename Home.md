@@ -4,3 +4,10 @@
 
 ### Screencasts
 * [Using the Intridea Tweetstream Gem](http://screencast.com/t/DAywY28Ln)
+
+### Projects using TweetStream
+* [eew_jp_notify](https://github.com/chsh/eew_jp_notify)
+* [safubot](https://github.com/mispy/safubot)
+* [TweetHose](https://github.com/kristiankristensen/TweetHose)
+* [Tweetbot](https://github.com/coreyhaines/tweetbot)
+* [Woot](https://github.com/shuber/woot)
